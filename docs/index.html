@@ -3,299 +3,189 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pavio — Rent collection & operations for PG and hostel owners</title>
-<meta name="description" content="Pavio is a payment-first operations platform for India's PG and hostel owners: Razorpay rent collection, WhatsApp reminders, bed &amp; occupancy management, and a tenant self-service app.">
+<title>Pavio: rent collection for PGs and hostels, books and helpdesk for housing societies</title>
+<meta name="description" content="Pavio Rentals collects rent for PGs and hostels. Pavio Communities keeps the books, helpdesk and notices for housing societies. Now in early access.">
+<link rel="canonical" href="https://pavio.tech/">
+<meta property="og:site_name" content="Pavio">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pavio: rent collection for PGs and hostels, books and helpdesk for housing societies">
+<meta property="og:description" content="Pavio Rentals collects rent for PGs and hostels. Pavio Communities keeps the books, helpdesk and notices for housing societies. Now in early access.">
+<meta property="og:url" content="https://pavio.tech/">
+<meta name="theme-color" content="#0F5C4A">
 <link rel="icon" type="image/svg+xml" href="assets/img/logo-mark.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&family=Noto+Sans+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="container nav">
-    <a class="brand" href="#top">
-      <img src="assets/img/logo-mark.svg" alt="">
-      Pavio
-    </a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#features">Features</a>
-      <a href="#how-it-works">How it works</a>
-      <a href="#pricing">Pricing</a>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="assets/img/logo-mark.svg" alt="">Pavio</a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="rentals.html">Rentals</a><a href="communities.html">Communities</a><a href="pricing.html">Pricing</a><a href="about.html">About</a>
+      <a class="nav-cta-m" href="contact.html">Request early access</a>
     </nav>
-    <div class="nav-actions">
-      <a class="btn btn-secondary" href="#pricing">Log in</a>
-      <a class="btn btn-primary" href="#pricing">Get started free</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <a class="btn btn-solid nav-cta" href="contact.html">Request early access</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
   </div>
 </header>
-
-<main id="top">
-
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <p class="eyebrow">Built for India's PG &amp; hostel operators</p>
-        <h1>Collect rent on time. Run your property from one screen.</h1>
-        <p class="lede">Pavio turns rent collection, bed occupancy, and tenant communication into one simple system — Razorpay payment links, automatic WhatsApp reminders, and a real-time bed map, built for how Indian PGs and hostels actually run.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-gold btn-lg" href="#pricing">Get started free</a>
-          <a class="btn btn-secondary btn-lg" href="#how-it-works">See how it works</a>
-        </div>
-        <p class="hero-note">Free plan available &middot; no credit card required for 1 property, up to 10 beds.</p>
-      </div>
-
-      <div class="hero-visual" aria-hidden="true">
-        <div class="mock-window">
-          <div class="mock-topbar">
-            <span class="mock-title">Sunrise PG · Overview</span>
-            <span class="mock-pill">Synced</span>
-          </div>
-          <div class="mock-body">
-            <div class="mock-stats">
-              <div class="mock-stat">
-                <div class="label">Occupancy</div>
-                <div class="value">42/48</div>
-              </div>
-              <div class="mock-stat">
-                <div class="label">Collected</div>
-                <div class="value">₹94,800</div>
-              </div>
-              <div class="mock-stat warn">
-                <div class="label">Overdue</div>
-                <div class="value">₹8,200</div>
-              </div>
-            </div>
-            <div class="mock-row">
-              <div>
-                <div class="name">Anil Kumar</div>
-                <div class="sub">204-C · Weekly</div>
-              </div>
-              <span class="mock-badge paid">Paid</span>
-            </div>
-            <div class="mock-row">
-              <div>
-                <div class="name">Ravi Menon</div>
-                <div class="sub">112-A · Weekly</div>
-              </div>
-              <span class="mock-badge overdue">Overdue</span>
-            </div>
-            <div class="mock-row">
-              <div>
-                <div class="name">Suresh Pillai</div>
-                <div class="sub">305-B · Daily</div>
-              </div>
-              <span class="mock-badge pending">Pending</span>
-            </div>
-          </div>
-        </div>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 class="h-display">Know who has paid, before anyone has to ask.</h1>
+      <p class="lede">Pavio is two products. Pavio Rentals collects rent for PGs and hostels. Pavio Communities keeps the books, helpdesk and notices for housing societies.</p>
+      <div class="btn-row">
+        <a class="btn btn-solid" href="contact.html">Request early access</a>
+        <a class="btn btn-line" href="#products">Compare the two products</a>
       </div>
     </div>
-  </section>
-
-  <div class="strip">
-    <div class="container">
-      The rent-collection loop, automated end to end: <strong>invoice → payment link → confirmation → receipt</strong> — no spreadsheets, no manual follow-up calls.
+    <div class="scene">
+      <div class="scene-controls">
+        <div class="seg" role="group" aria-label="Choose a sample building">
+          <button type="button" data-mode="hostel" aria-pressed="true">PG or hostel</button>
+          <button type="button" data-mode="society" aria-pressed="false">Housing society</button>
+        </div>
+        <span class="scene-name" id="sceneName">Sample PG: 30 rooms, one month</span>
+      </div>
+      <div class="building" id="building" role="img" aria-label="A sample building. Gold windows are homes that have paid this month."></div>
+      <noscript><p class="small muted">Turn on JavaScript to watch the sample building fill up as rent arrives.</p></noscript>
+      <div class="scene-read">
+        <span class="big fig" id="sceneCollected">&#8377;0</span>
+        <span class="of" id="sceneDue"></span>
+      </div>
+      <p class="scene-event" id="sceneEvent"></p>
+      <ul class="legend" aria-label="Window colours">
+        <li><i class="l-paid"></i>Paid</li>
+        <li><i></i>Not paid yet</li>
+        <li><i class="l-overdue"></i>Overdue</li>
+        <li><i class="l-vacant"></i>Empty</li>
+      </ul>
     </div>
   </div>
+</section>
 
-  <!-- Features -->
-  <section id="features">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Everything the front desk used to track on paper</p>
-        <h2>One system for rent, rooms, and residents</h2>
-        <p>Built around the actual workflow of running a PG or hostel — not a generic property CRM adapted after the fact.</p>
+<div class="wrap">
+  <nav class="fork" aria-label="Choose your product">
+    <a href="rentals.html">
+      <h2 class="h-sub">I run a PG or hostel</h2>
+      <p>Collect rent on time, see every bed, and let tenants pay and raise problems from their phone.</p>
+      <span class="go">See Pavio Rentals</span>
+    </a>
+    <a href="communities.html">
+      <h2 class="h-sub">I am on a society committee</h2>
+      <p>Keep the society's books, answer residents' tickets, and send notices to everyone, a block or a role.</p>
+      <span class="go">See Pavio Communities</span>
+    </a>
+  </nav>
+</div>
+
+<section class="band" id="products">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 class="h-section">Two products, kept apart on purpose.</h2>
+      <p class="lede">A hostel and a housing society run differently, so Pavio does not squeeze them into one app. Each product has its own sign-in, its own data and its own screens. Underneath, they share payments, messaging and access control.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="compare">
+        <thead><tr><td><span class="visually-hidden">Topic</span></td><th scope="col">Pavio Rentals</th><th scope="col">Pavio Communities</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Built for</th><td data-label="Pavio Rentals">Owners and managers of PGs, hostels and co-living homes.</td><td data-label="Pavio Communities">Resident welfare associations and apartment owners' committees.</td></tr>
+          <tr><th scope="row">You manage</th><td data-label="Pavio Rentals">Beds, tenants, rent, deposits, agreements and complaints.</td><td data-label="Pavio Communities">Flats, residents, dues, helpdesk tickets, notices, documents and bookings.</td></tr>
+          <tr><th scope="row">Money works like</th><td data-label="Pavio Rentals">Rent invoices with Razorpay payment links. Cash is recorded by hand. Every payment gets a receipt.</td><td data-label="Pavio Communities">Charges and billing runs, receipts approved by a second person, and a ledger that always balances.</td></tr>
+          <tr><th scope="row">Residents use</th><td data-label="Pavio Rentals">A tenant mobile app to pay rent, see the lease, and raise maintenance requests.</td><td data-label="Pavio Communities">Web sign-in with a phone code, and a request to join their community. A resident mobile app is planned.</td></tr>
+          <tr><th scope="row">Languages</th><td data-label="Pavio Rentals">English.</td><td data-label="Pavio Communities">English, with Malayalam, Tamil, Hindi and Telugu in draft.</td></tr>
+          <tr><th scope="row">Price</th><td data-label="Pavio Rentals">Free for one property of up to 10 beds. Paid plans from &#8377;99 a month.</td><td data-label="Pavio Communities">Set with the first societies. Ask us.</td></tr>
+          <tr><th scope="row">Stage</th><td data-label="Pavio Rentals">Early access.</td><td data-label="Pavio Communities">Early access.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band band-tint">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 class="h-section">What sits under both.</h2>
+    </div>
+    <dl class="index">
+      <div><dt>Payments that match themselves</dt><dd>Rentals takes UPI and cards through Razorpay and confirms each one automatically. Communities posts every receipt to a ledger.</dd></div>
+      <div><dt>Messages where people already are</dt><dd>Rentals sends payment confirmations and reminders on WhatsApp, with SMS if WhatsApp fails. Communities sends notices to a flat, a block or everyone.</dd></div>
+      <div><dt>The right people see the right things</dt><dd>Owners, managers and accountants in Rentals. Presidents, secretaries, treasurers, guards and facility staff in Communities.</dd></div>
+      <div><dt>Separate by design</dt><dd>A hostel account and a society account never share data, sign-in or billing. Each product has its own web address.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 class="h-section">A month in each product.</h2>
+      <p class="lede">Both start with money, because money is where the daily chasing happens.</p>
+    </div>
+    <div class="two-col">
+      <div>
+        <h3 class="h-sub">In Pavio Rentals</h3>
+        <ol class="steps">
+          <li><h3>Invoice created</h3><p>Rent cycles run on their own, or you add a one-off charge in seconds.</p></li>
+          <li><h3>Payment link sent</h3><p>The tenant gets a Razorpay link. Cash or UPI paid in person, you record yourself.</p></li>
+          <li><h3>Confirmed automatically</h3><p>The payment is matched the moment it clears. No bank statement to check.</p></li>
+          <li><h3>Receipt and message</h3><p>A PDF receipt is made and a WhatsApp or SMS confirmation goes to the tenant.</p></li>
+        </ol>
       </div>
-
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">₹</div>
-          <h3>Rent collection, automated</h3>
-          <p>Razorpay payment links, UPI and cards, or manual cash entry — every payment reconciles automatically and issues a PDF receipt, no manual bookkeeping.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">🔁</div>
-          <h3>Recurring billing &amp; proration</h3>
-          <p>Daily, weekly, or monthly rent cycles, anchored to each tenant's own start date, with automatic proration when a stay ends mid-cycle.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">💬</div>
-          <h3>WhatsApp-first reminders</h3>
-          <p>Payment confirmations and dues reminders go out on WhatsApp — where tenants already are — with SMS as an automatic fallback.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">🛏️</div>
-          <h3>Live bed &amp; occupancy map</h3>
-          <p>Floors, rooms, and beds as a real, clickable map — check tenants in and out, see vacancies at a glance, and track occupancy per property.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">📱</div>
-          <h3>Tenant self-service app</h3>
-          <p>Renters get their own app to view their rental and lease details, raise complaints, and request a stay renewal — without calling the office.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">🪪</div>
-          <h3>Aadhaar OTP verification</h3>
-          <p>Tenants verify their identity themselves with a simple consent-and-OTP flow — no ID photocopies changing hands at the front desk.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">🧾</div>
-          <h3>Finance ledger &amp; reports</h3>
-          <p>A real income/expense ledger alongside rent — CSV export, collection-rate and occupancy reporting, and a category breakdown at a glance.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">🔐</div>
-          <h3>Roles &amp; permissions</h3>
-          <p>Owner, manager, staff, and warden roles out of the box — plus custom roles with fine-grained permissions for larger teams.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon" aria-hidden="true">🏢</div>
-          <h3>Multi-property, one login</h3>
-          <p>Switch between properties instantly and see occupancy, collections, and overdue rent for each one without logging in and out.</p>
-        </div>
+      <div>
+        <h3 class="h-sub">In Pavio Communities</h3>
+        <ol class="steps">
+          <li><h3>Set the charges</h3><p>Decide what each flat pays and when, for maintenance, sinking fund or anything else.</p></li>
+          <li><h3>Run billing</h3><p>One billing run raises the dues for every flat at once.</p></li>
+          <li><h3>Record receipts</h3><p>One person records, another approves. A cheque counts once it clears.</p></li>
+          <li><h3>Close the month</h3><p>A closed month cannot be changed. Mistakes are fixed with a reversal that shows who did it.</p></li>
+        </ol>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- How it works -->
-  <section id="how-it-works" style="background:var(--surface)">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">The payment loop</p>
-        <h2>From invoice to receipt, without a follow-up call</h2>
-        <p>This is the core flow Pavio was built around first — the part of running a PG that eats the most time.</p>
-      </div>
-
-      <div class="timeline">
-        <div class="timeline-step">
-          <div class="timeline-node">1</div>
-          <h3>Invoice generated</h3>
-          <p>Rent cycles run automatically, or an owner records a one-off charge in seconds.</p>
-        </div>
-        <div class="timeline-step">
-          <div class="timeline-node">2</div>
-          <h3>Payment link sent</h3>
-          <p>A Razorpay link goes to the tenant — or the owner records cash/UPI paid in person.</p>
-        </div>
-        <div class="timeline-step">
-          <div class="timeline-node">3</div>
-          <h3>Confirmed automatically</h3>
-          <p>Webhooks reconcile the payment the moment it clears — no manual matching against a bank statement.</p>
-        </div>
-        <div class="timeline-step">
-          <div class="timeline-node">4</div>
-          <h3>Receipt &amp; notification</h3>
-          <p>A PDF receipt is generated and a WhatsApp/SMS confirmation goes out — to owner and tenant, automatically.</p>
-        </div>
-      </div>
+<section class="band band-deep cta on-dark">
+  <div class="wrap">
+    <h2>Tell us about your building.</h2>
+    <p>We are opening Pavio to a few PGs, hostels and societies at a time, and setting it up with each one. There are no customer logos on this site yet. We would rather earn them.</p>
+    <div class="btn-row">
+      <a class="btn btn-lamp" href="contact.html">Request early access</a>
+      <a class="btn btn-line" href="pricing.html">See pricing</a>
     </div>
-  </section>
-
-  <!-- Pricing -->
-  <section id="pricing" style="background:var(--surface)">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Simple pricing</p>
-        <h2>Start free. Grow into what you need.</h2>
-        <p>Every plan includes the core rent-collection loop. Higher tiers add more properties, more beds, and more team controls.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <div class="plan-card">
-          <div class="plan-name">Free</div>
-          <div class="plan-price">₹0<span>/mo</span></div>
-          <p class="plan-positioning">Try Pavio</p>
-          <p class="plan-limits">1 property, up to 10 beds</p>
-          <a class="btn btn-secondary" href="#top">Get started</a>
-        </div>
-        <div class="plan-card">
-          <div class="plan-name">Bronze</div>
-          <div class="plan-price">₹99<span>/mo</span></div>
-          <p class="plan-positioning">+ WhatsApp reminders, Aadhaar KYC</p>
-          <p class="plan-limits">1 property, up to 20 beds</p>
-          <a class="btn btn-secondary" href="#top">Choose Bronze</a>
-        </div>
-        <div class="plan-card featured">
-          <span class="plan-tag">Most popular</span>
-          <div class="plan-name">Silver</div>
-          <div class="plan-price">₹199<span>/mo</span></div>
-          <p class="plan-positioning">+ WhatsApp reminders, Aadhaar KYC</p>
-          <p class="plan-limits">Up to 5 properties, up to 200 beds</p>
-          <a class="btn btn-primary" href="#top">Choose Silver</a>
-        </div>
-        <div class="plan-card">
-          <div class="plan-name">Gold</div>
-          <div class="plan-price">₹499<span>/mo</span></div>
-          <p class="plan-positioning">+ Roles &amp; permissions, reports</p>
-          <p class="plan-limits">Up to 10 properties, up to 400 beds</p>
-          <a class="btn btn-secondary" href="#top">Choose Gold</a>
-        </div>
-        <div class="plan-card">
-          <div class="plan-name">Platinum</div>
-          <div class="plan-price" style="font-size:19px">Custom</div>
-          <p class="plan-positioning">+ Dedicated support</p>
-          <p class="plan-limits">Unlimited properties &amp; beds</p>
-          <a class="btn btn-secondary" href="#contact">Talk to us</a>
-        </div>
-      </div>
-      <p class="pricing-note">Prices in INR, billed monthly. Pavio is in early access — pricing and limits may evolve as we work with our first properties.</p>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta-band" id="contact">
-    <div class="container">
-      <h2>Run your PG on one system, not five spreadsheets.</h2>
-      <p>Pavio is in early access. We're onboarding a small number of PG and hostel owners directly — tell us about your property and we'll get you set up.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-gold btn-lg" href="mailto:hello@pavio.tech">Talk to our team</a>
-        <a class="btn btn-secondary btn-lg" style="border-color:rgba(255,255,255,.4); color:#fff" href="#pricing">See pricing</a>
-      </div>
-    </div>
-  </section>
-
+  </div>
+</section>
 </main>
-
 <footer class="site-footer">
-  <div class="container">
+  <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="#top">
-          <img src="assets/img/logo-mark.svg" alt="">
-          Pavio
-        </a>
-        <p>Rent collection and property operations for India's PG and hostel owners.</p>
+        <a class="brand" href="index.html"><img src="assets/img/logo-mark.svg" alt="">Pavio</a>
+        <p>Rent collection for PGs and hostels. Books, helpdesk and notices for housing societies.</p>
       </div>
       <div class="footer-col">
-        <h4>Product</h4>
-        <a href="#features">Features</a>
-        <a href="#how-it-works">How it works</a>
-        <a href="#pricing">Pricing</a>
+        <h4>Products</h4>
+        <a href="rentals.html">Pavio Rentals</a>
+        <a href="communities.html">Pavio Communities</a>
+        <a href="pricing.html">Pricing</a>
       </div>
       <div class="footer-col">
-        <h4>For tenants</h4>
-        <p>Pavio app</p>
-        <p>Pay rent online</p>
-        <p>Raise a complaint</p>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </div>
       <div class="footer-col">
-        <h4>Contact</h4>
+        <h4>Write to us</h4>
         <a href="mailto:hello@pavio.tech">hello@pavio.tech</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Pavio. All rights reserved.</span>
-      <span>Made for PGs and hostels across India.</span>
+      <span>Made for PGs, hostels and housing societies across India.</span>
     </div>
   </div>
 </footer>
-
 <script src="assets/js/main.js"></script>
 </body>
 </html>
