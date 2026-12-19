@@ -36,6 +36,7 @@ docs/
   index.html            home: hero building scene, product fork, comparison, shared foundation, month steps
   rentals.html          Pavio Rentals (PGs and hostels)
   communities.html      Pavio Communities (housing societies)
+  apps.html             mobile apps: tenant app (built) and Communities resident app (planned)
   pricing.html          Rentals plans table, Communities pricing note, FAQ
   about.html            principles, and an honest "what exists today" status table
   contact.html          early-access form (opens the visitor's email app, sends nothing itself)
@@ -65,7 +66,11 @@ Things stated carefully on purpose, so keep them true if you edit:
 - Aadhaar OTP verification is shown as "coming soon": the provider in `tenant-service` is still a
   mock until live UIDAI access exists.
 - Rentals amenities and food are shown as "release in progress".
-- The Communities resident mobile app and bank statement import are stated as planned.
+- The Communities resident mobile app and bank statement import are stated as planned. The
+  per-role list on `apps.html` comes from the requirements docs and the sign-in design, not from
+  built features.
+- Store availability of the tenant app is not claimed: the FAQ says store listings are not ready.
+  Update `apps.html` once the app is published.
 - Malayalam, Tamil, Hindi and Telugu are stated as drafts awaiting native reviewers.
 - Communities pricing is "set with the first societies", because no Communities plans exist yet.
 - There is no security page, on purpose (it was removed earlier). The ledger rules on the
