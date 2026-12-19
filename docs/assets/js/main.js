@@ -13,6 +13,25 @@
     });
   }
 
+  /* ---------- Dashboard screenshots: scale the true-size replicas to the column ---------- */
+  var shots = document.querySelectorAll('.webshot');
+  if (shots.length) {
+    var MIN = 0.58; // below this the text is unreadable, so the frame scrolls sideways instead
+    var fit = function (shot) {
+      var view = shot.querySelector('.ws-view');
+      var w = parseFloat(shot.style.getPropertyValue('--w'));
+      if (!view || !w) return;
+      shot.style.setProperty('--k', String(Math.max(MIN, Math.min(1, view.clientWidth / w))));
+    };
+    if ('ResizeObserver' in window) {
+      var ro = new ResizeObserver(function (entries) { entries.forEach(function (e) { fit(e.target.closest('.webshot')); }); });
+      shots.forEach(function (s) { fit(s); ro.observe(s.querySelector('.ws-view')); });
+    } else {
+      shots.forEach(fit);
+      window.addEventListener('resize', function () { shots.forEach(fit); });
+    }
+  }
+
   /* ---------- Hero scene: rent arrives, windows light up ---------- */
   var building = document.getElementById('building');
   if (building) initScene(building);
