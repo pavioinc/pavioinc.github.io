@@ -33,20 +33,42 @@ through Jekyll first.
 
 ```
 docs/
-  index.html            single-page site: hero, features, how it works, security, pricing, contact
-  assets/css/style.css  design tokens + layout
-  assets/js/main.js     mobile nav toggle only
-  assets/img/           logo mark (inline SVG source)
-  .nojekyll
+  index.html            home: hero building scene, product fork, comparison, shared foundation, month steps
+  rentals.html          Pavio Rentals (PGs and hostels)
+  communities.html      Pavio Communities (housing societies)
+  pricing.html          Rentals plans table, Communities pricing note, FAQ
+  about.html            principles, and an honest "what exists today" status table
+  contact.html          early-access form (opens the visitor's email app, sends nothing itself)
+  404.html              uses root-relative paths because GitHub Pages serves it for any missing path
+  sitemap.xml, robots.txt
+  assets/css/style.css  tokens + layout (Archivo for headlines and figures, Noto Sans for text)
+  assets/js/main.js     mobile nav, the hero building scene, the contact form
+  assets/img/           logo mark
 ```
+
+Header, footer and call-to-action blocks are repeated in each page; there is no build step. When
+you change one, change it in every page.
 
 ## Content notes
 
-Copy is grounded in what's actually built (see `pavio/README.md` and
-`requirements/PHASE1-MVP-ISSUES.md` in the main project) — the payment loop, bed
-management, WhatsApp notifications, tenant app scope, Aadhaar OTP flow, RBAC, and the
-exact pricing tiers from `pavio/auth-service/src/plans.ts`. No fabricated customer
-logos or testimonials, since the product hasn't had a live pilot yet (Phase 1 backlog
-issue 15 is still open) — the CTA is framed as early access rather than general
-availability. Update the pricing grid here by hand if `plans.ts` changes; it's not
-generated from it.
+Copy is grounded in what is built (see `pavio/README.md` and each service's README): Rentals is
+the owner dashboard, the tenant app and amenities; Communities is the committee dashboard and
+the finance ledger. Rental plan limits are from `pavio/auth-service/src/plans.ts` and are
+copied by hand into `pricing.html` (and the small plans panel on `rentals.html`); update them if
+`plans.ts` changes. The plans table assumes each plan includes the one before it, which is how
+`plans.ts` words it ("+ ...").
+
+Things stated carefully on purpose, so keep them true if you edit:
+
+- No customer logos, testimonials or usage numbers. Everything in a product mock is labelled
+  sample data. The hero building is invented sample data.
+- Aadhaar OTP verification is shown as "coming soon": the provider in `tenant-service` is still a
+  mock until live UIDAI access exists.
+- Rentals amenities and food are shown as "release in progress".
+- The Communities resident mobile app and bank statement import are stated as planned.
+- Malayalam, Tamil, Hindi and Telugu are stated as drafts awaiting native reviewers.
+- Communities pricing is "set with the first societies", because no Communities plans exist yet.
+- There is no security page, on purpose (it was removed earlier). The ledger rules on the
+  Communities and About pages are product behaviour enforced by the database.
+
+Not included yet: privacy policy and terms pages, and a social-share image (`og:image`).
