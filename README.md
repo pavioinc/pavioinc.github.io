@@ -39,6 +39,7 @@ docs/
   apps.html             mobile apps: tenant app (built) and Communities resident app (planned)
   pricing.html          Rentals plans table, Communities pricing note, FAQ
   about.html            principles, and an honest "what exists today" status table
+  privacy.html, terms.html   privacy policy and terms of use (drafts, see Content notes)
   contact.html          early-access form (opens the visitor's email app, sends nothing itself)
   404.html              uses root-relative paths because GitHub Pages serves it for any missing path
   sitemap.xml, robots.txt
@@ -76,4 +77,11 @@ Things stated carefully on purpose, so keep them true if you edit:
 - There is no security page, on purpose (it was removed earlier). The ledger rules on the
   Communities and About pages are product behaviour enforced by the database.
 
-Not included yet: privacy policy and terms pages, and a social-share image (`og:image`).
+- `privacy.html` and `terms.html` were drafted from what the code does with data (providers, what is
+  stored, retention). They are not legal advice and need review by a lawyer. They name no legal
+  entity, address, grievance officer or court city because none is recorded in this repo. Update
+  them when a provider or data practice changes, and when Aadhaar verification goes live.
+- The site loads Google Fonts and is hosted on GitHub Pages; the privacy page says so. Adding
+  analytics or cookies, or changing hosts, means updating it.
+
+Not included yet: a social-share image (`og:image`).
