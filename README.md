@@ -68,6 +68,12 @@ Things stated carefully on purpose, so keep them true if you edit:
   (`pavio/tenant-app/lib/features/home`) at its true 390x844 point size, using the app's colours,
   type sizes, copy patterns and Material icons (loaded as a font subset). Names, amounts and dates
   are sample data. If the app's home screen changes, update the mockups to match.
+- The browser-window screens on `rentals.html` and `communities.html` replicate the real dashboards
+  (`pavio/owner-dashboard`, `pavio/community-dashboard` and the shared `pavio/ui` library): sidebar,
+  top bar, tokens, tables, badges and copy are taken from that code. They are drawn at true pixel
+  size and scaled to the column by a small script in `main.js`; on a phone the frame scrolls sideways
+  instead of shrinking the text. Names, amounts and dates are sample data. If a dashboard screen
+  changes, update the matching screen.
 - Aadhaar OTP verification is shown as "coming soon": the provider in `tenant-service` is still a
   mock until live UIDAI access exists.
 - Rentals amenities and food are shown as "release in progress".
