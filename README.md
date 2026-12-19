@@ -64,6 +64,10 @@ Things stated carefully on purpose, so keep them true if you edit:
 
 - No customer logos, testimonials or usage numbers. Everything in a product mock is labelled
   sample data. The hero building is invented sample data.
+- The phone mockups on `rentals.html` and `apps.html` replicate the real tenant app home screen
+  (`pavio/tenant-app/lib/features/home`) at its true 390x844 point size, using the app's colours,
+  type sizes, copy patterns and Material icons (loaded as a font subset). Names, amounts and dates
+  are sample data. If the app's home screen changes, update the mockups to match.
 - Aadhaar OTP verification is shown as "coming soon": the provider in `tenant-service` is still a
   mock until live UIDAI access exists.
 - Rentals amenities and food are shown as "release in progress".
