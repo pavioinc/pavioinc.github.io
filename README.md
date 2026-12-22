@@ -61,9 +61,8 @@ the small plans panel on `rentals.html`; update them if the model changes. The s
 and bed caps only, so the table shows just those, the Free limits and WhatsApp/Aadhaar access;
 properties, roles, reports and support per plan are left out until they are decided. No GST is
 charged until Pavio is GST registered; after that it is added to these prices, and the site's wording
-changes with it. The app's signup and Razorpay code (`auth-service/src/plans.ts`,
-`payment-service/src/plans.ts`) still use the older Free/Bronze/Silver/Gold/Platinum plans, so
-the site and the app differ until those are changed.
+changes with it. The app charges from the `plans` table (database migration 063); a price change
+there needs the same change here.
 
 Things stated carefully on purpose, so keep them true if you edit:
 
