@@ -55,10 +55,14 @@ you change one, change it in every page.
 
 Copy is grounded in what is built (see `pavio/README.md` and each service's README): Rentals is
 the owner dashboard, the tenant app and amenities; Communities is the committee dashboard and
-the finance ledger. Rental plan limits are from `pavio/auth-service/src/plans.ts` and are
-copied by hand into `pricing.html` (and the small plans panel on `rentals.html`); update them if
-`plans.ts` changes. The plans table assumes each plan includes the one before it, which is how
-`plans.ts` words it ("+ ...").
+the finance ledger. Rentals plans (Free, Starter, Growth, Pro, Scale) are from
+`pricing/pavio-pricing-model.xlsx` (20 Dec 2026) and are copied by hand into `pricing.html` and
+the small plans panel on `rentals.html`; update them if the model changes. The sheet gives prices
+and bed caps only, so the table shows just those, the Free limits and WhatsApp/Aadhaar access;
+properties, roles, reports and support per plan are left out until they are decided. No GST is
+charged until Pavio is GST registered; after that it is added to these prices, and the site's wording
+changes with it. The app charges from the `plans` table (database migration 063); a price change
+there needs the same change here.
 
 Things stated carefully on purpose, so keep them true if you edit:
 
@@ -83,7 +87,8 @@ Things stated carefully on purpose, so keep them true if you edit:
 - Store availability of the tenant app is not claimed: the FAQ says store listings are not ready.
   Update `apps.html` once the app is published.
 - Malayalam, Tamil, Hindi and Telugu are stated as drafts awaiting native reviewers.
-- Communities pricing is "set with the first societies", because no Communities plans exist yet.
+- Communities pricing is "set with the first societies". The spreadsheet proposes 12 rupees a flat with a
+  1,500 rupee monthly minimum, but it says to test that with committees first, so it is not published.
 - There is no security page, on purpose (it was removed earlier). The ledger rules on the
   Communities and About pages are product behaviour enforced by the database.
 
