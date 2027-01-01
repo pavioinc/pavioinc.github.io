@@ -29,9 +29,25 @@ option — no GitHub Actions workflow needed.
 `docs/.nojekyll` is included so GitHub Pages serves the files as-is without running them
 through Jekyll first.
 
+## Deploying to Cloudflare Workers
+
+The same static site can be served by Cloudflare Workers using Wrangler's static assets.
+`wrangler.jsonc` points the deployment at `docs/`; no application code or build step is
+needed.
+
+1. Install Node.js and npm, then authenticate with Cloudflare: `npx wrangler login`.
+2. From the repository root, run `npx wrangler deploy`.
+3. To use a custom domain, add it to this Worker in the Cloudflare dashboard.
+
+For automatic deployments, connect this repository in Cloudflare Workers Builds. Wrangler
+detects `wrangler.jsonc` and deploys the static assets when the build command is `npx wrangler
+deploy`. The contact form still opens the visitor's email app and does not submit data to
+Cloudflare.
+
 ## Structure
 
 ```
+wrangler.jsonc         Cloudflare Workers static-assets configuration
 docs/
   index.html            home: hero building scene, product fork, comparison, shared foundation, month steps
   rentals.html          Pavio Rentals (PGs and hostels)
